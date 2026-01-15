@@ -1,0 +1,2 @@
+#!/bin/bash
+~/repos/gmail-cli/venv/bin/python ~/repos/gmail-cli/gmail "$@"
